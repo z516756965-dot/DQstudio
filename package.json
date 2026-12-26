@@ -1,0 +1,10 @@
+{
+  "name": "wordpuzzle-zoo",
+  "private": true,
+  "scripts": {
+    "start": "node preview.mjs",
+    "dev": "node preview.mjs",
+    "build": "node lesson/build.cjs index.html",
+    "test": "node lesson/check.cjs"
+  }
+}
